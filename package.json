@@ -1,0 +1,15 @@
+{
+  "name": "bot-whatsapp-mandalog",
+  "version": "1.0.0",
+  "description": "Webhook WhatsApp com envio de PDF por tipo de veiculo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.1.3",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "multer": "^2.0.2"
+  }
+}
